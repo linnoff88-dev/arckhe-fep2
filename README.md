@@ -1,10 +1,10 @@
-[![arckhe-fep2 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fep2/)
+[![arckhe-fep2 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fep2/guia/guia/)
 
 # arckhe-fep2 — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-fep2/
+**URL:** https://linnoff88-dev.github.io/arckhe-fep2/guia/guia/
 
 ## Estrutura
 
@@ -20,7 +20,7 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-fep2/)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-fep2/guia/guia/)
 - [Repositório](https://github.com/linnoff88-dev/arckhe-fep2)
 
 ---
